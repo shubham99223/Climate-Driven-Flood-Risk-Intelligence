@@ -1,0 +1,8 @@
+{
+  "n_test_counties": 86,
+  "median_absolute_error": 19848.544786206898,
+  "p75_absolute_error": 40821.558000000005,
+  "p90_absolute_error": 70380.44944680852,
+  "p95_absolute_error": 77824.45096544776,
+  "mean_signed_error": -17782.78149668174
+}

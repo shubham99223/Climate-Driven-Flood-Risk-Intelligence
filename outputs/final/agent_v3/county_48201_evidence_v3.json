@@ -1,0 +1,81 @@
+{
+  "countyCode": "48201",
+  "prediction": {
+    "predicted_severity": 5756.8613,
+    "actual_severity": 35960.98786330458,
+    "absolute_error": 30204.12653517958
+  },
+  "claims": {
+    "claim_count": 1745,
+    "payment_known_claims": 1507,
+    "total_claim_payment": 54193208.71,
+    "average_claim_payment": 35960.98786330458
+  },
+  "noaa": {
+    "event_count": 79,
+    "flood_events": 6,
+    "flash_floods": 4,
+    "thunderstorms": 36,
+    "hail_events": 28,
+    "tornadoes": 5,
+    "property_damage": 73103000.0
+  },
+  "nri": {
+    "county_name": "Harris",
+    "overall_score": 99.93638676844785,
+    "overall_rating": "Very High",
+    "inland_flood_score": 99.96819338422392,
+    "inland_flood_rating": "Very High",
+    "claim_rank": 1,
+    "nri_rank": 1
+  },
+  "global_shap_drivers": [
+    {
+      "feature": "noaa_property_damage",
+      "importance": 0.6231601
+    },
+    {
+      "feature": "flash_flood_count",
+      "importance": 0.5046008
+    },
+    {
+      "feature": "flood_event_count",
+      "importance": 0.37141338
+    },
+    {
+      "feature": "thunderstorm_count",
+      "importance": 0.3691717
+    },
+    {
+      "feature": "noaa_event_count",
+      "importance": 0.3477247
+    },
+    {
+      "feature": "hail_count",
+      "importance": 0.31715304
+    },
+    {
+      "feature": "tornado_count",
+      "importance": 0.2743931
+    }
+  ],
+  "model_metrics": {
+    "training_period": "2020-2023",
+    "testing_period": "2024",
+    "baseline_mae": 31190.320108790947,
+    "baseline_rmse": 67629.59133581785,
+    "baseline_r2": -0.1584354966413355,
+    "model_mae": 32673.7214794086,
+    "model_rmse": 65970.5888013083,
+    "model_r2": -0.10229807994390039
+  },
+  "error_context": {
+    "n_test_counties": 86,
+    "median_absolute_error": 19848.544786206898,
+    "p75_absolute_error": 40821.558000000005,
+    "p90_absolute_error": 70380.44944680852,
+    "p95_absolute_error": 77824.45096544776,
+    "mean_signed_error": -17782.78149668174
+  },
+  "generated_at": "2026-11-23T22:14:29.025107+00:00"
+}
